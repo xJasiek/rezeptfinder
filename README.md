@@ -27,9 +27,6 @@ Jedes Rezept hat seine eigene Detailseite mit Zutatenliste, Schritt-für-Schritt
 * ⚡ Caching der API-Antworten für schnelle Ladezeiten
 * 🎥 Video- und Quellen-Links, sofern das Rezept welche mitbringt
 
-## Screenshots
-
-> Die Bilder hier sind nur Platzhalter. Nach dem ersten Start kannst du eigene Screenshots reinpacken (z.B. in `docs/`).
 
 | Startseite & Suche | Detailseite | Favoriten |
 | :---: | :---: | :---: |
